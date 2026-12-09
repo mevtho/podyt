@@ -14,6 +14,15 @@
  *   env $(cat worker.env | xargs) php worker.php
  */
 
+/**
+ * Writes a line prefixed with a UTC timestamp, so runs can be dated from
+ * the launchd log.
+ */
+function logLine(string $message, $stream = STDOUT): void
+{
+    fwrite($stream, '[' . gmdate('Y-m-d H:i:s') . ' UTC] ' . $message . "\n");
+}
+
 $baseUrl = rtrim(getenv('WORKER_BASE_URL') ?: '', '/');
 $token = getenv('WORKER_API_TOKEN') ?: '';
 $ytDlpBin = getenv('YOUTUBE_DL_BINARY') ?: 'yt-dlp';
@@ -21,7 +30,7 @@ $ffmpegBin = getenv('FFMPEG_BINARY') ?: 'ffmpeg';
 $tmpDir = getenv('WORKER_TMP_DIR') ?: sys_get_temp_dir();
 
 if ($baseUrl === '' || $token === '') {
-    fwrite(STDERR, "WORKER_BASE_URL and WORKER_API_TOKEN must be set.\n");
+    logLine("WORKER_BASE_URL and WORKER_API_TOKEN must be set.", STDERR);
     exit(1);
 }
 
@@ -81,7 +90,7 @@ while (true) {
     $next = apiGet($baseUrl, $token, '/api/worker/jobs/next');
 
     if ($next['json'] === null) {
-        echo "Failed to fetch next job (HTTP {$next['status']}): {$next['body']}\n";
+        logLine("Failed to fetch next job (HTTP {$next['status']}): {$next['body']}");
         break;
     }
 
@@ -95,7 +104,7 @@ while (true) {
     $sourceUrl = $job['source_url'];
     $outPath = rtrim($tmpDir, '/') . '/' . $job['uuid'] . '.mp3';
 
-    echo "Downloading episode {$episodeId} ({$sourceUrl})...\n";
+    logLine("Downloading episode {$episodeId} ({$sourceUrl})...");
 
     $cmd = sprintf(
         '%s --extract-audio --audio-format mp3 --prefer-ffmpeg --ffmpeg-location %s --output %s %s 2>&1',
@@ -108,7 +117,7 @@ while (true) {
     $output = shell_exec($cmd);
 
     if (!file_exists($outPath) || filesize($outPath) === 0) {
-        echo "Download failed for episode {$episodeId}:\n{$output}\n";
+        logLine("Download failed for episode {$episodeId}:\n{$output}");
         apiPostFail($baseUrl, $token, "/api/worker/jobs/{$episodeId}/fail", (string) $output ?: 'yt-dlp produced no output');
         continue;
     }
@@ -116,15 +125,15 @@ while (true) {
     $upload = apiPostFile($baseUrl, $token, "/api/worker/jobs/{$episodeId}/complete", $outPath);
 
     if ($upload['status'] !== 200 || ($upload['json']['status'] ?? null) !== 'ok') {
-        echo "Upload failed for episode {$episodeId} (HTTP {$upload['status']}): {$upload['body']}\n";
-        echo "Leaving {$outPath} on disk so it isn't re-downloaded; the claim will go stale and can be retried.\n";
+        logLine("Upload failed for episode {$episodeId} (HTTP {$upload['status']}): {$upload['body']}");
+        logLine("Leaving {$outPath} on disk so it isn't re-downloaded; the claim will go stale and can be retried.");
         continue;
     }
 
-    echo "Uploaded episode {$episodeId}.\n";
+    logLine("Uploaded episode {$episodeId}.");
 
     @unlink($outPath);
     $processed++;
 }
 
-echo "Done. Processed {$processed} job(s).\n";
+logLine("Done. Processed {$processed} job(s).");
