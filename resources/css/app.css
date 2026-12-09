@@ -1,6 +1,11 @@
-@import 'tailwindcss';
+@import 'tailwindcss' source(none);
 
 @config '../../tailwind.config.js';
+
+@source '../views';
+@source '../js';
+@source '../../storage/framework/views/*.php';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 
 /*
  * Tailwind v4 changed the default border and ring colors to currentColor.
