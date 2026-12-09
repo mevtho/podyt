@@ -1,0 +1,235 @@
+{
+  "_ApplicationLogo-DE2hR0p4.js": {
+    "file": "assets/ApplicationLogo-DE2hR0p4.js",
+    "name": "ApplicationLogo",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_ArrowPathIcon-B5xkZO0h.js": {
+    "file": "assets/ArrowPathIcon-B5xkZO0h.js",
+    "name": "ArrowPathIcon",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_Authenticated-BhADmCBi.js": {
+    "file": "assets/Authenticated-BhADmCBi.js",
+    "name": "Authenticated",
+    "imports": [
+      "resources/js/app.jsx",
+      "_ApplicationLogo-DE2hR0p4.js"
+    ]
+  },
+  "_Guest-DB9OrbWj.js": {
+    "file": "assets/Guest-DB9OrbWj.js",
+    "name": "Guest",
+    "imports": [
+      "resources/js/app.jsx",
+      "_ApplicationLogo-DE2hR0p4.js"
+    ]
+  },
+  "_Label-BdbbCWGs.js": {
+    "file": "assets/Label-BdbbCWGs.js",
+    "name": "Label",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_PlusCircleIcon-DWURD9UK.js": {
+    "file": "assets/PlusCircleIcon-DWURD9UK.js",
+    "name": "PlusCircleIcon",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_Section-BOzuOjo0.js": {
+    "file": "assets/Section-BOzuOjo0.js",
+    "name": "Section",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_ValidationErrors-obInOV3B.js": {
+    "file": "assets/ValidationErrors-obInOV3B.js",
+    "name": "ValidationErrors",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Bq9H_mXg.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/Pages/Auth/ConfirmPassword.jsx": {
+    "file": "assets/ConfirmPassword-CXYjEOxj.js",
+    "name": "ConfirmPassword",
+    "src": "resources/js/Pages/Auth/ConfirmPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Guest-DB9OrbWj.js",
+      "_ValidationErrors-obInOV3B.js",
+      "_Label-BdbbCWGs.js"
+    ]
+  },
+  "resources/js/Pages/Auth/ForgotPassword.jsx": {
+    "file": "assets/ForgotPassword-CYDdhGFU.js",
+    "name": "ForgotPassword",
+    "src": "resources/js/Pages/Auth/ForgotPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Guest-DB9OrbWj.js",
+      "_ValidationErrors-obInOV3B.js"
+    ]
+  },
+  "resources/js/Pages/Auth/Login.jsx": {
+    "file": "assets/Login-Di4AcaNL.js",
+    "name": "Login",
+    "src": "resources/js/Pages/Auth/Login.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Guest-DB9OrbWj.js",
+      "_ValidationErrors-obInOV3B.js",
+      "_Label-BdbbCWGs.js"
+    ]
+  },
+  "resources/js/Pages/Auth/Register.jsx": {
+    "file": "assets/Register-D1eadSZ5.js",
+    "name": "Register",
+    "src": "resources/js/Pages/Auth/Register.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Guest-DB9OrbWj.js",
+      "_ValidationErrors-obInOV3B.js",
+      "_Label-BdbbCWGs.js"
+    ]
+  },
+  "resources/js/Pages/Auth/ResetPassword.jsx": {
+    "file": "assets/ResetPassword-LHwRhw76.js",
+    "name": "ResetPassword",
+    "src": "resources/js/Pages/Auth/ResetPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Guest-DB9OrbWj.js",
+      "_ValidationErrors-obInOV3B.js",
+      "_Label-BdbbCWGs.js"
+    ]
+  },
+  "resources/js/Pages/Auth/VerifyEmail.jsx": {
+    "file": "assets/VerifyEmail-BN6xFVUp.js",
+    "name": "VerifyEmail",
+    "src": "resources/js/Pages/Auth/VerifyEmail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Guest-DB9OrbWj.js"
+    ]
+  },
+  "resources/js/Pages/Dashboard.jsx": {
+    "file": "assets/Dashboard-CsgtcGvE.js",
+    "name": "Dashboard",
+    "src": "resources/js/Pages/Dashboard.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Authenticated-BhADmCBi.js"
+    ]
+  },
+  "resources/js/Pages/Feed/Create.jsx": {
+    "file": "assets/Create-CBDUNYBj.js",
+    "name": "Create",
+    "src": "resources/js/Pages/Feed/Create.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Authenticated-BhADmCBi.js",
+      "resources/js/Pages/Feed/FeedForm.jsx",
+      "_Section-BOzuOjo0.js"
+    ]
+  },
+  "resources/js/Pages/Feed/Edit.jsx": {
+    "file": "assets/Edit-B6RYkyRA.js",
+    "name": "Edit",
+    "src": "resources/js/Pages/Feed/Edit.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Authenticated-BhADmCBi.js",
+      "_ArrowPathIcon-B5xkZO0h.js",
+      "resources/js/Pages/Feed/FeedForm.jsx",
+      "_Section-BOzuOjo0.js"
+    ]
+  },
+  "resources/js/Pages/Feed/FeedForm.jsx": {
+    "file": "assets/FeedForm-DONhM0rq.js",
+    "name": "FeedForm",
+    "src": "resources/js/Pages/Feed/FeedForm.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_PlusCircleIcon-DWURD9UK.js"
+    ]
+  },
+  "resources/js/Pages/Feed/Index.jsx": {
+    "file": "assets/Index-o9rmnQUB.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Feed/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Authenticated-BhADmCBi.js",
+      "_PlusCircleIcon-DWURD9UK.js"
+    ]
+  },
+  "resources/js/Pages/Feed/Show.jsx": {
+    "file": "assets/Show-D3bZtPE5.js",
+    "name": "Show",
+    "src": "resources/js/Pages/Feed/Show.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Authenticated-BhADmCBi.js",
+      "_ArrowPathIcon-B5xkZO0h.js"
+    ]
+  },
+  "resources/js/Pages/Welcome.jsx": {
+    "file": "assets/Welcome-BYz9xa9x.js",
+    "name": "Welcome",
+    "src": "resources/js/Pages/Welcome.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-Bz9EHoJ_.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Pages/Auth/ConfirmPassword.jsx",
+      "resources/js/Pages/Auth/ForgotPassword.jsx",
+      "resources/js/Pages/Auth/Login.jsx",
+      "resources/js/Pages/Auth/Register.jsx",
+      "resources/js/Pages/Auth/ResetPassword.jsx",
+      "resources/js/Pages/Auth/VerifyEmail.jsx",
+      "resources/js/Pages/Dashboard.jsx",
+      "resources/js/Pages/Feed/Create.jsx",
+      "resources/js/Pages/Feed/Edit.jsx",
+      "resources/js/Pages/Feed/FeedForm.jsx",
+      "resources/js/Pages/Feed/Index.jsx",
+      "resources/js/Pages/Feed/Show.jsx",
+      "resources/js/Pages/Welcome.jsx"
+    ]
+  }
+}

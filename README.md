@@ -28,7 +28,7 @@ For converting the downloaded youtube video to mp3, ffmpeg is required, accessib
 
 Workers need to be configured following laravel's queue documentation to perform the conversion to mp3 and associated tasks.
 
-**Required to be database or [laravel-workflow](https://github.com/laravel-workflow/laravel-workflow) compatible driver (not sync)**
+**Required to be database or [durable-workflow](https://github.com/durable-workflow/workflow) compatible driver (not sync)**
 
 # Credits
 

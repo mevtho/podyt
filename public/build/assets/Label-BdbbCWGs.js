@@ -1,0 +1,1 @@
+import{s as e,t}from"./app-Bz9EHoJ_.js";e();var n=t();function r({forInput:e,value:t,className:r,children:i}){return(0,n.jsx)(`label`,{htmlFor:e,className:`block font-medium text-sm text-primary-700 `+r,children:t||i})}export{r as t};
