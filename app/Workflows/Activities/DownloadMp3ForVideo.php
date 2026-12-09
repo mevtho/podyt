@@ -24,7 +24,7 @@ class DownloadMp3ForVideo extends Activity
         $proxies = $this->getProxyParameter();
 
         $cmd = sprintf(
-            "%s --extract-audio --audio-format mp3 --prefer-ffmpeg --ffmpeg-location %s %s --output \"%s\" \"%s\" 2>&1",
+            "%s --extract-audio --audio-format mp3 --ffmpeg-location %s %s --output \"%s\" \"%s\" 2>&1",
             /* youtube-dl */ config('youtube.youtube-dl-bin'),
             /* --ffmpeg-location */ config('youtube.ffmpeg-bin'),
             $proxies,

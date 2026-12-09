@@ -107,7 +107,7 @@ while (true) {
     logLine("Downloading episode {$episodeId} ({$sourceUrl})...");
 
     $cmd = sprintf(
-        '%s --extract-audio --audio-format mp3 --prefer-ffmpeg --ffmpeg-location %s --output %s %s 2>&1',
+        '%s --extract-audio --audio-format mp3 --ffmpeg-location %s --output %s %s 2>&1',
         $ytDlpBin,
         escapeshellarg($ffmpegBin),
         escapeshellarg($outPath),
