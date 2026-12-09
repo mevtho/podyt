@@ -4,10 +4,10 @@
     "description": "podyt - build a podcast feed from youtube videos",
     "require": {
         "php": "^8.3",
-        "ext-pdo": "*",
         "ext-dom": "*",
+        "ext-pdo": "*",
         "alaouy/youtube": "^2.2.6",
-        "durable-workflow/workflow": "^2.51",
+        "durable-workflow/workflow": "^1.1",
         "guzzlehttp/guzzle": "^7.10",
         "inertiajs/inertia-laravel": "^3.8",
         "laravel/framework": "^13.0",

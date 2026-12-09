@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "60674b79666dae6125dd11fed2ff1bae",
+    "content-hash": "db2f90605f0572bba14221dc7c21d1d1",
     "packages": [
         {
             "name": "alaouy/youtube",
@@ -67,69 +67,6 @@
             },
             "time": "2026-03-03T21:22:32+00:00",
             "published-time": "2026-03-04T13:21:46+00:00"
-        },
-        {
-            "name": "apache/avro",
-            "version": "1.12.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/apache/avro.git",
-                "reference": "8fa2067f70e3012cb3fd9a8839cd97e8c7cc1772"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/apache/avro/zipball/8fa2067f70e3012cb3fd9a8839cd97e8c7cc1772",
-                "reference": "8fa2067f70e3012cb3fd9a8839cd97e8c7cc1772",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^7.1 || ^8.0"
-            },
-            "require-dev": {
-                "ext-curl": "*",
-                "ext-json": "*",
-                "ext-pcntl": "*",
-                "ext-xml": "*",
-                "php-mock/php-mock-phpunit": "^2.10",
-                "phpunit/phpunit": "^7.5 || ^8.5 || ^9.5",
-                "squizlabs/php_codesniffer": "3.*"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "1.0.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Apache\\Avro\\": "lang/php/lib/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "Apache-2.0"
-            ],
-            "authors": [
-                {
-                    "name": "Apache Avro Developers",
-                    "email": "dev@avro.apache.org",
-                    "homepage": "http://avro.apache.org"
-                }
-            ],
-            "description": "Apache Avro™ is a data serialization system.",
-            "homepage": "http://avro.apache.org",
-            "keywords": [
-                "avro",
-                "data",
-                "serialization"
-            ],
-            "support": {
-                "email": "dev@avro.apache.org",
-                "issues": "https://issues.apache.org/jira/browse/AVRO",
-                "source": "https://github.com/apache/avro/tree/release-1.12.2"
-            },
-            "time": "2026-08-07T12:56:37+00:00",
-            "published-time": "2026-08-20T00:45:19+00:00"
         },
         {
             "name": "brick/math",
@@ -577,44 +514,30 @@
         },
         {
             "name": "durable-workflow/workflow",
-            "version": "2.51.0",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/durable-workflow/workflow.git",
-                "reference": "21873d0d36535f33db5ce388ad7f605f852ece8e"
+                "reference": "c58e5b3ed3c68b31ccf71b83b0f530e7aa3be9a7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/durable-workflow/workflow/zipball/21873d0d36535f33db5ce388ad7f605f852ece8e",
-                "reference": "21873d0d36535f33db5ce388ad7f605f852ece8e",
+                "url": "https://api.github.com/repos/durable-workflow/workflow/zipball/c58e5b3ed3c68b31ccf71b83b0f530e7aa3be9a7",
+                "reference": "c58e5b3ed3c68b31ccf71b83b0f530e7aa3be9a7",
                 "shasum": ""
             },
             "require": {
-                "apache/avro": "^1.12",
-                "laravel/framework": "^12.74.0|^13.44.1",
-                "php": "^8.2",
-                "react/promise": "^2.9|^3.0",
-                "symfony/yaml": "^6.0|^7.0|^8.0"
-            },
-            "conflict": {
-                "open-telemetry/api": "<1.10.1 || >=2.0"
+                "laravel/framework": "^9.0|^10.0|^11.0|^12.0|^13.0",
+                "php": "^8.1",
+                "react/promise": "^2.9|^3.0"
             },
             "replace": {
                 "laravel-workflow/laravel-workflow": "self.version"
             },
             "require-dev": {
-                "aws/aws-sdk-php": "^3.0",
-                "doctrine/dbal": "^3.7",
-                "open-telemetry/api": "^1.10.1",
-                "open-telemetry/exporter-otlp": "^1.4",
-                "open-telemetry/sdk": "^1.0",
-                "orchestra/testbench": "^10.0|^11.0",
+                "orchestra/testbench": "^8.0",
                 "phpstan/phpstan": "^2.0",
                 "symplify/easy-coding-standard": "^11.0"
-            },
-            "suggest": {
-                "durable-workflow/sdk": "Framework-neutral client and remote-worker SDK for the standalone Durable Workflow server.",
-                "open-telemetry/api": "Optional application-owned trace propagation API, version 1.10.1 or later in the 1.x line."
             },
             "type": "library",
             "extra": {
@@ -622,20 +545,11 @@
                     "providers": [
                         "Workflow\\Providers\\WorkflowServiceProvider"
                     ]
-                },
-                "branch-alias": {
-                    "dev-main": "2.0.x-dev"
-                },
-                "durable-workflow": {
-                    "product-train": "2.51.0",
-                    "laravel-embedded-upgrade-contract": "resources/laravel-embedded-upgrade-contract.json",
-                    "laravel-dependency-security-policy": "resources/laravel-dependency-security-policy.json"
                 }
             },
             "autoload": {
                 "files": [
-                    "src/functions.php",
-                    "src/V2/functions.php"
+                    "src/functions.php"
                 ],
                 "psr-4": {
                     "Workflow\\": "src/"
@@ -651,13 +565,13 @@
                     "email": "support@durable-workflow.com"
                 }
             ],
-            "description": "Embedded durable workflow runtime and orchestration engine for Laravel applications.",
+            "description": "Durable workflow engine that allows users to write long running persistent distributed workflows (orchestrations) in PHP powered by Laravel queues.",
             "support": {
                 "issues": "https://github.com/durable-workflow/workflow/issues",
-                "source": "https://github.com/durable-workflow/workflow/tree/2.51.0"
+                "source": "https://github.com/durable-workflow/workflow/tree/1.1.1"
             },
-            "time": "2026-12-09T00:12:14+00:00",
-            "published-time": "2026-12-09T00:40:24+00:00"
+            "time": "2026-11-11T14:32:51+00:00",
+            "published-time": "2026-11-11T14:43:21+00:00"
         },
         {
             "name": "egulias/email-validator",
@@ -7412,84 +7326,6 @@
             "published-time": "2026-11-28T12:12:43+00:00"
         },
         {
-            "name": "symfony/yaml",
-            "version": "v8.2.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/yaml.git",
-                "reference": "f73c6c770da98c69037cccfebc314cead3333599"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/f73c6c770da98c69037cccfebc314cead3333599",
-                "reference": "f73c6c770da98c69037cccfebc314cead3333599",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.4.1",
-                "symfony/polyfill-ctype": "^1.8"
-            },
-            "conflict": {
-                "symfony/console": "<8.2"
-            },
-            "require-dev": {
-                "opis/json-schema": "^2.6",
-                "symfony/console": "^8.2",
-                "yaml/yaml-test-suite": "*"
-            },
-            "bin": [
-                "Resources/bin/yaml-lint"
-            ],
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Symfony\\Component\\Yaml\\": ""
-                },
-                "exclude-from-classmap": [
-                    "/Tests/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Fabien Potencier",
-                    "email": "fabien@symfony.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Loads and dumps YAML files",
-            "homepage": "https://symfony.com",
-            "support": {
-                "source": "https://github.com/symfony/yaml/tree/v8.2.0"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-11-27T13:28:56+00:00",
-            "published-time": "2026-11-28T12:11:52+00:00"
-        },
-        {
             "name": "tightenco/ziggy",
             "version": "v2.7.0",
             "source": {
@@ -10721,6 +10557,84 @@
             ],
             "time": "2024-10-20T05:08:20+00:00",
             "published-time": "2024-10-20T05:09:39+00:00"
+        },
+        {
+            "name": "symfony/yaml",
+            "version": "v8.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/yaml.git",
+                "reference": "f73c6c770da98c69037cccfebc314cead3333599"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/f73c6c770da98c69037cccfebc314cead3333599",
+                "reference": "f73c6c770da98c69037cccfebc314cead3333599",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4.1",
+                "symfony/polyfill-ctype": "^1.8"
+            },
+            "conflict": {
+                "symfony/console": "<8.2"
+            },
+            "require-dev": {
+                "opis/json-schema": "^2.6",
+                "symfony/console": "^8.2",
+                "yaml/yaml-test-suite": "*"
+            },
+            "bin": [
+                "Resources/bin/yaml-lint"
+            ],
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Yaml\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Loads and dumps YAML files",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/yaml/tree/v8.2.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-11-27T13:28:56+00:00",
+            "published-time": "2026-11-28T12:11:52+00:00"
         }
     ],
     "aliases": [],
@@ -10730,8 +10644,8 @@
     "prefer-lowest": false,
     "platform": {
         "php": "^8.3",
-        "ext-pdo": "*",
-        "ext-dom": "*"
+        "ext-dom": "*",
+        "ext-pdo": "*"
     },
     "platform-dev": {},
     "platform-overrides": {
