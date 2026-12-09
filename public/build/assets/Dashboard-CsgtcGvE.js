@@ -1,0 +1,1 @@
+import{n as e,s as t,t as n}from"./app-Bz9EHoJ_.js";import{t as r}from"./Authenticated-BhADmCBi.js";t();var i=n();function a(t){return(0,i.jsxs)(r,{header:`Dashboard`,children:[(0,i.jsx)(e,{title:`Dashboard`}),`You're logged in!`]})}export{a as default};
