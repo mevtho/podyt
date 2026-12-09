@@ -141,7 +141,7 @@ export default function Show({feed}) {
                                 <div className="h-16 w-32 text-center shrink-0">
                                     <img src={episode.picture_url} className="h-full" alt="youtube thumbnail"/>
                                 </div>
-                                <div className="grow shrink">
+                                <div className="grow shrink min-w-0">
                                     <div className="flex items-center justify-between">
                                         <p className="text-sm font-medium text-primary-600 truncate">
                                             {episode.title}
